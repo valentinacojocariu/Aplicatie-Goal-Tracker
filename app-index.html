@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goal Tracker - Proiect Semestrial JS</title>
+    <link rel="stylesheet" href="app-styles.css"> 
+</head>
+<body>
+
+    <div class="app-container">
+        <h1>🎯 Goal Tracker</h1>
+        <p>Your next 'to-do' things!</p>
+        
+        <form id="goal-form">
+            <input 
+                type="text" 
+                id="goal-input" 
+                placeholder="Adaugă un obiectiv (Ex: Învață Python)" 
+                required
+            >
+            <button type="submit" class="btn-app">Adaugă</button>
+        </form>
+
+        <h3>Obiective Curente:</h3>
+        <ul id="goals-list">
+            </ul>
+    </div>
+
+    <footer>
+        <p>Proiect realizat de Cojocariu Andreea-Valentina.</p>
+    </footer>
+
+    <script src="app-script.js"></script> 
+
+</body>
+</html>
